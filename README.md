@@ -22,6 +22,7 @@ repo/
 ├── helperOAI.py                     # OpenAI API helper functions
 ├── empathy_judge.txt                # Prompt template
 ├── requirements.txt                 # Python dependencies
+├── dataset_card.pdf                 # Dataset card
 └── README.md                        # This file
 ```
 
@@ -85,6 +86,7 @@ The dataset is provided in `sense-7_dataset.xlsx` with multiple sheets. The foll
   - EmpathyOverall: Overall empathy rating per turn (1 = Very poor; 5 = Very good)
   - 7 dimension ratings per turn: Affective, Cognitive, Response, Prosocial, Interest, Contextual, Relational (1 = Very poor; 5 = Very good)
 
+For a full description, see the [Dataset Card (PDF)](./dataset_card.pdf).
 
 ## Usage
 
