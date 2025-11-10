@@ -218,7 +218,10 @@ If you use this code or dataset, please cite:
 
 ## License
 
-[License information to be added]
+This project is licensed under the **Community Data License Agreement – Permissive, Version 2.0 (CDLA-P 2.0)**.  
+See the [LICENSE.md](./LICENSE.md) file for the full text.
+
+[![License: CDLA-Permissive-2.0](https://img.shields.io/badge/License-CDLA--P--2.0-blue.svg)](https://cdla.dev/permissive-2-0/)
 
 ## Privacy & Cookies
 
