@@ -80,7 +80,6 @@ The dataset is provided in `sense-7_dataset.xlsx` with multiple sheets. The foll
 
 - **Messages**: Contains conversation turns with empathy annotations
   - MessageId: Order of the conversational turn
-  - TimeOffsetSeconds: Number of seconds since the start of the conversation (i.e., participant input)
   - Role: user/assistant
   - Content: Message text
   - EmpathyOverall: Overall empathy rating per turn (1 = Very poor; 5 = Very good)
